@@ -8,25 +8,25 @@ body {
 
 @layer base {
   :root {
-    --background: 216 33% 97%;
+    --background: 220 13% 96%;
     --foreground: 224 43% 11%;
     --card: 0 0% 100%;
     --card-foreground: 224 43% 11%;
     --popover: 0 0% 100%;
     --popover-foreground: 224 43% 11%;
-    --primary: 221 83% 53%;
+    --primary: 262 62% 50%;
     --primary-foreground: 0 0% 100%;
-    --secondary: 225 73% 40%;
+    --secondary: 278 80% 65%;
     --secondary-foreground: 0 0% 100%;
     --muted: 220 13% 91%;
     --muted-foreground: 220 9% 45%;
-    --accent: 45 93% 56%;
+    --accent: 38 92% 50%;
     --accent-foreground: 224 43% 11%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
     --border: 220 13% 89%;
     --input: 220 13% 89%;
-    --ring: 221 83% 53%;
+    --ring: 262 62% 50%;
     --chart-1: 12 76% 61%;
     --chart-2: 173 58% 39%;
     --chart-3: 197 37% 24%;
@@ -41,23 +41,23 @@ body {
     --card-foreground: 215 28% 93%; /* #E2E8F0 - Light Gray/White */
     --popover: 224 71% 4%; /* #0F172A - Deep Navy/Black */
     --popover-foreground: 215 28% 93%; /* #E2E8F0 - Light Gray/White */
-    --primary: 201 94% 60%; /* #38BDF8 - Cyan/Neon Blue */
-    --primary-foreground: 224 71% 4%; /* #0F172A - Deep Navy/Black */
-    --secondary: 216 34% 17%; /* #1E293B - Cool Gray */
-    --secondary-foreground: 215 28% 93%; /* #E2E8F0 - Light Gray/White */
+    --primary: 262 70% 60%; /* A slightly brighter purple for dark mode */
+    --primary-foreground: 215 28% 93%;
+    --secondary: 278 80% 70%; /* A slightly brighter violet for dark mode */
+    --secondary-foreground: 215 28% 93%;
     --muted: 216 34% 17%; /* #1E293B - Cool Gray */
     --muted-foreground: 215 20% 65%; /* Softer than main text */
-    --accent: 326 84% 65%; /* #F472B6 - Soft Pink */
-    --accent-foreground: 224 71% 4%; /* #0F172A - Deep Navy/Black */
+    --accent: 38 95% 55%; /* A slightly brighter amber for dark mode */
+    --accent-foreground: 224 71% 4%;
     --destructive: 0 63% 31%;
     --destructive-foreground: 210 40% 98%;
     --border: 216 34% 17%; /* #1E293B - Cool Gray */
     --input: 216 34% 17%; /* #1E293B - Cool Gray */
-    --ring: 201 94% 60%; /* #38BDF8 - Cyan/Neon Blue */
-    --chart-1: 201 94% 60%;
-    --chart-2: 326 84% 65%;
-    --chart-3: 215 28% 93%;
-    --chart-4: 224 71% 4%;
+    --ring: 262 70% 60%;
+    --chart-1: 262 70% 60%;
+    --chart-2: 278 80% 70%;
+    --chart-3: 38 95% 55%;
+    --chart-4: 215 28% 93%;
     --chart-5: 216 34% 17%;
   }
 }
