@@ -35,30 +35,30 @@ body {
     --radius: 0.5rem;
   }
   .dark {
-    --background: 224 43% 11%;
-    --foreground: 216 33% 97%;
-    --card: 223 30% 15%;
-    --card-foreground: 216 33% 97%;
-    --popover: 224 43% 11%;
-    --popover-foreground: 216 33% 97%;
-    --primary: 221 83% 53%;
-    --primary-foreground: 0 0% 100%;
-    --secondary: 225 73% 40%;
-    --secondary-foreground: 0 0% 100%;
-    --muted: 223 30% 15%;
-    --muted-foreground: 220 9% 55%;
-    --accent: 45 93% 56%;
-    --accent-foreground: 224 43% 11%;
-    --destructive: 0 62.8% 30.6%;
-    --destructive-foreground: 0 0% 98%;
-    --border: 223 30% 15%;
-    --input: 223 30% 15%;
-    --ring: 221 83% 53%;
-    --chart-1: 220 70% 50%;
-    --chart-2: 160 60% 45%;
-    --chart-3: 30 80% 55%;
-    --chart-4: 280 65% 60%;
-    --chart-5: 340 75% 55%;
+    --background: 224 71% 4%; /* #0F172A - Deep Navy/Black */
+    --foreground: 215 28% 93%; /* #E2E8F0 - Light Gray/White */
+    --card: 216 34% 17%; /* #1E293B - Cool Gray */
+    --card-foreground: 215 28% 93%; /* #E2E8F0 - Light Gray/White */
+    --popover: 224 71% 4%; /* #0F172A - Deep Navy/Black */
+    --popover-foreground: 215 28% 93%; /* #E2E8F0 - Light Gray/White */
+    --primary: 201 94% 60%; /* #38BDF8 - Cyan/Neon Blue */
+    --primary-foreground: 224 71% 4%; /* #0F172A - Deep Navy/Black */
+    --secondary: 216 34% 17%; /* #1E293B - Cool Gray */
+    --secondary-foreground: 215 28% 93%; /* #E2E8F0 - Light Gray/White */
+    --muted: 216 34% 17%; /* #1E293B - Cool Gray */
+    --muted-foreground: 215 20% 65%; /* Softer than main text */
+    --accent: 326 84% 65%; /* #F472B6 - Soft Pink */
+    --accent-foreground: 224 71% 4%; /* #0F172A - Deep Navy/Black */
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 216 34% 17%; /* #1E293B - Cool Gray */
+    --input: 216 34% 17%; /* #1E293B - Cool Gray */
+    --ring: 201 94% 60%; /* #38BDF8 - Cyan/Neon Blue */
+    --chart-1: 201 94% 60%;
+    --chart-2: 326 84% 65%;
+    --chart-3: 215 28% 93%;
+    --chart-4: 224 71% 4%;
+    --chart-5: 216 34% 17%;
   }
 }
 
