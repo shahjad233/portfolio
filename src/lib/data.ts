@@ -1,13 +1,13 @@
 import { Github, Linkedin, Mail, Code, Database, Cloud, GitBranch, Braces, Component, Server } from 'lucide-react';
 
 export const profile = {
-  name: 'Dev Sharma',
+  name: 'Shahad Rain',
   role: 'MERN Stack | Java | Python Fresher',
-  resumeUrl: '/DevSharma_Resume.pdf',
+  resumeUrl: '/ShahadRain_Resume.pdf',
   social: {
-    email: 'mailto:dev.sharma@example.com',
-    linkedin: 'https://www.linkedin.com/in/devsharma-placeholder',
-    github: 'https://github.com/devsharma-placeholder',
+    email: 'mailto:shahad.rain@example.com',
+    linkedin: 'https://www.linkedin.com/in/shahadrain-placeholder',
+    github: 'https://github.com/shahadrain-placeholder',
   },
 } as const;
 
@@ -34,7 +34,7 @@ export const projects = [
     image: 'https://placehold.co/600x400.png',
     imageHint: 'e-commerce website',
     techStack: ['React', 'Node.js', 'Express', 'MongoDB', 'Redux'],
-    githubUrl: 'https://github.com/devsharma-placeholder/ecommerce',
+    githubUrl: 'https://github.com/shahadrain-placeholder/ecommerce',
     liveUrl: '#',
   },
   {
@@ -43,7 +43,7 @@ export const projects = [
     image: 'https://placehold.co/600x400.png',
     imageHint: 'task management',
     techStack: ['React', 'TypeScript', 'Tailwind CSS', 'Firebase'],
-    githubUrl: 'https://github.com/devsharma-placeholder/task-manager',
+    githubUrl: 'https://github.com/shahadrain-placeholder/task-manager',
     liveUrl: '#',
   },
   {
@@ -52,7 +52,7 @@ export const projects = [
     image: 'https://placehold.co/600x400.png',
     imageHint: 'blogging platform',
     techStack: ['Python', 'Django', 'PostgreSQL', 'HTML/CSS'],
-    githubUrl: 'https://github.com/devsharma-placeholder/blog-platform',
+    githubUrl: 'https://github.com/shahadrain-placeholder/blog-platform',
     liveUrl: '#',
   },
   {
@@ -61,7 +61,7 @@ export const projects = [
     image: 'https://placehold.co/600x400.png',
     imageHint: 'weather app',
     techStack: ['Java', 'Spring Boot', 'Thymeleaf', 'REST API'],
-    githubUrl: 'https://github.com/devsharma-placeholder/weather-app',
+    githubUrl: 'https://github.com/shahadrain-placeholder/weather-app',
     liveUrl: '#',
   },
 ] as const;

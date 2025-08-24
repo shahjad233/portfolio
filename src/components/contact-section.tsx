@@ -122,7 +122,7 @@ export function ContactSection() {
             <div className="space-y-4">
                <Link href={profile.social.email} className="flex items-center gap-3 group">
                   <Mail className="h-6 w-6 text-muted-foreground group-hover:text-primary transition-colors"/>
-                  <span className="text-muted-foreground group-hover:text-primary transition-colors">dev.sharma@example.com</span>
+                  <span className="text-muted-foreground group-hover:text-primary transition-colors">shahad.rain@example.com</span>
                </Link>
                <Link href={profile.social.linkedin} target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 group">
                   <Linkedin className="h-6 w-6 text-muted-foreground group-hover:text-primary transition-colors"/>

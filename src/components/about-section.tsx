@@ -10,7 +10,7 @@ export function AboutSection() {
           <div className="flex flex-col items-center md:items-start text-center md:text-left">
             <Avatar className="w-32 h-32 mb-4 border-4 border-primary shadow-lg">
                 <AvatarImage src="https://placehold.co/200x200.png" alt="Developer Avatar" data-ai-hint="man portrait"/>
-                <AvatarFallback>DS</AvatarFallback>
+                <AvatarFallback>SR</AvatarFallback>
             </Avatar>
             <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl font-headline">About Me</h2>
           </div>
