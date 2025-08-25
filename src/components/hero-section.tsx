@@ -8,7 +8,7 @@ import { useToast } from "@/hooks/use-toast";
 import { generateTagline } from '@/ai/flows/generate-tagline';
 
 export function HeroSection() {
-  const [tagline, setTagline] = useState("A fresher developer passionate about building things for the web.");
+  const [tagline, setTagline] = useState("A developer passionate about building things for the web.");
   const [isLoading, setIsLoading] = useState(false);
   const { toast } = useToast();
 

@@ -2,7 +2,7 @@ import { Github, Linkedin, Mail, Code, Database, Cloud, GitBranch, Braces, Compo
 
 export const profile = {
   name: 'Shahad Rain',
-  role: 'MERN Stack | Java | Python Fresher',
+  role: 'MERN Stack | Java | Python Developer',
   resumeUrl: '/ShahadRain_Resume.pdf',
   social: {
     email: 'mailto:shahjadra233@gmail.com',
