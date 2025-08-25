@@ -36,8 +36,30 @@ export function HeroSection() {
   };
 
   return (
-    <section id="home" className="w-full py-24 md:py-32 lg:py-40 bg-background">
-      <div className="container px-4 md:px-6 text-center">
+    <section id="home" className="relative w-full py-24 md:py-32 lg:py-40 bg-background overflow-hidden">
+      <div className="absolute top-0 left-0 w-full h-full" id="particle-container">
+          <div className="particle"></div>
+          <div className="particle"></div>
+          <div className="particle"></div>
+          <div className="particle"></div>
+          <div className="particle"></div>
+          <div className="particle"></div>
+          <div className="particle"></div>
+          <div className="particle"></div>
+          <div className="particle"></div>
+          <div className="particle"></div>
+          <div className="particle"></div>
+          <div className="particle"></div>
+          <div className="particle"></div>
+          <div className="particle"></div>
+          <div className="particle"></div>
+          <div className="particle"></div>
+          <div className="particle"></div>
+          <div className="particle"></div>
+          <div className="particle"></div>
+          <div className="particle"></div>
+      </div>
+      <div className="container relative px-4 md:px-6 text-center">
         <div className="flex flex-col items-center space-y-4">
           <h1 className="text-4xl font-bold tracking-tighter sm:text-5xl md:text-6xl lg:text-7xl font-headline bg-clip-text text-transparent bg-gradient-to-r from-primary to-accent">
             {profile.name}
@@ -45,7 +67,7 @@ export function HeroSection() {
           <p className="text-lg md:text-xl text-muted-foreground">
             {profile.role}
           </p>
-          <div className="p-4 bg-card border rounded-lg shadow-sm max-w-2xl mx-auto">
+          <div className="p-4 bg-card/80 backdrop-blur-sm border rounded-lg shadow-sm max-w-2xl mx-auto">
              <p className="text-base md:text-lg text-foreground italic">
                 "{tagline}"
             </p>
