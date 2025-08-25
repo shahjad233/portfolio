@@ -5,9 +5,9 @@ export const profile = {
   role: 'MERN Stack | Java | Python Fresher',
   resumeUrl: '/ShahadRain_Resume.pdf',
   social: {
-    email: 'mailto:shahad.rain@example.com',
-    linkedin: 'https://www.linkedin.com/in/shahadrain-placeholder',
-    github: 'https://github.com/shahadrain-placeholder',
+    email: 'mailto:shahjadra233@gmail.com',
+    linkedin: 'https://www.linkedin.com/in/shahjad-rain-developer',
+    github: 'https://github.com/shahjad233',
   },
 } as const;
 
