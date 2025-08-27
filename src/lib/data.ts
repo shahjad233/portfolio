@@ -2,7 +2,7 @@ import { Github, Linkedin, Mail, Code, Database, Cloud, GitBranch, Braces, Compo
 
 export const profile = {
   name: 'Shahad Rain',
-  role: 'MERN Stack | Java | Python Developer',
+  role: 'A developer passionate about building things for the web.',
   resumeUrl: '/ShahadRain_Resume.pdf',
   social: {
     email: 'mailto:shahjadra233@gmail.com',
@@ -30,9 +30,9 @@ export const skills = [
 export const projects = [
   {
     name: 'E-commerce Platform',
-    description: 'A full-stack MERN e-commerce web app with payments, cart, and admin dashboard.',
-    image: 'https://img.freepik.com/free-vector/shopping-with-technological-devices_1216592.jpg',
-    imageHint: 'e-commerce devices',
+    description: 'A full-stack MERN e-commerce web app with payments, shopping cart, and an admin dashboard for order management.',
+    image: 'https://picsum.photos/seed/ecommerce/600/400',
+    imageHint: 'ecommerce online shopping',
     techStack: ['React', 'Node.js', 'Express', 'MongoDB', 'Redux'],
     githubUrl: 'https://github.com/shahjad233/MERN-Ecommerce',
     liveUrl: '#',
