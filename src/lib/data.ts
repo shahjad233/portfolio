@@ -12,7 +12,7 @@ export const profile = {
 } as const;
 
 export const about = {
-  bio: "I'm a passionate and aspiring software developer, fresh out of my studies, with a keen interest in building beautiful and functional web applications. My expertise lies in the MERN stack, but I'm also proficient in Java and Python. I love tackling challenges, exploring new technologies, and I have a growing fascination with backend systems and cloud infrastructure. I'm eager to apply my skills to real-world projects and contribute to a dynamic team.",
+  bio: "I'm a passionate and aspiring software developer with a keen interest in building beautiful and functional web applications. My expertise lies in the MERN stack, but I'm also proficient in Java and Python. I love tackling challenges, exploring new technologies, and I have a growing fascination with backend systems and cloud infrastructure. I'm eager to apply my skills to real-world projects and contribute to a dynamic team.",
 } as const;
 
 export const skills = [
@@ -30,20 +30,20 @@ export const skills = [
 export const projects = [
   {
     name: 'E-commerce Platform',
-    description: 'A full-featured e-commerce website with product listings, shopping cart, user authentication, and a payment gateway integration.',
-    image: 'https://placehold.co/600x400.png',
-    imageHint: 'e-commerce website',
+    description: 'A full-stack MERN e-commerce web app with payments, cart, and admin dashboard.',
+    image: 'https://img.freepik.com/free-vector/abstract-background-with-squares_23-2148995948.jpg',
+    imageHint: 'e-commerce devices',
     techStack: ['React', 'Node.js', 'Express', 'MongoDB', 'Redux'],
-    githubUrl: 'https://github.com/shahadrain-placeholder/ecommerce',
-    liveUrl: '#',
+    githubUrl: 'https://github.com/shahjad233/MERN-Ecommerce',
+    liveUrl: 'https://s-cart-sand.vercel.app/',
   },
   {
     name: 'Blogging Platform',
     description: 'A CMS-style blogging platform where users can write, edit, and publish their articles. Includes features like comments and categories.',
-    image: 'https://placehold.co/600x400.png',
+    image: 'https://img.freepik.com/free-psd/3d-illustration-human-avatar-profile_23-2150671157.jpg',
     imageHint: 'blogging platform',
     techStack: ['Python', 'Django', 'PostgreSQL', 'HTML/CSS'],
-    githubUrl: 'https://github.com/shahadrain-placeholder/blog-platform',
+    githubUrl: 'https://github.com/shahjad233/Django-Blog',
     liveUrl: '#',
   },
 ] as const;
