@@ -19,13 +19,14 @@ type ProjectCardProps = {
 
 export function ProjectCard({ project }: ProjectCardProps) {
   return (
-    <Card className="flex flex-col h-full overflow-hidden transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+    <Card className="flex flex-col h-full overflow-hidden transition-all duration-300 hover:shadow-xl hover:-translate-y-1 border-border bg-secondary">
       <CardHeader className="p-0">
         <div className="aspect-video relative overflow-hidden">
           <Image
             src={project.image}
             alt={project.name}
-            fill
+            width={600}
+            height={400}
             className="object-cover"
             data-ai-hint={project.imageHint}
           />
